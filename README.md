@@ -1,5 +1,8 @@
-# xmonad
+# XMonad Configuration -- Sleepy Urumi
 Self build xmonad configuration.
+
+### Wallpaper
+My wallpaper: https://konachan.net/post/show/45050
 
 ## Star History
 
