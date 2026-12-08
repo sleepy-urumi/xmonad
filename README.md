@@ -3,7 +3,7 @@ Self build xmonad configuration.
 
 ### Browser's
 
-Main:https://librewolf.net/
+Main: https://librewolf.net/
 
 Secondary: https://ardia.dev/
 
