@@ -1,0 +1,90 @@
+* {
+    bg:       #29231D;
+    bg-alt:   #211C18;
+    fg:       #E4D3B9;
+    muted:    #A69A88;
+    gold:     #FEFEF6;
+    selected: #49352F;
+
+    background-color: @bg;
+    text-color: @fg;
+    font: "EB Garamond 14";
+}
+
+window {
+    location: north;
+    anchor: north;
+    y-offset: 32px;
+
+    width: 100%;
+
+    background-color: @bg;
+    border: 0px 0px 2px 0px;
+    border-color: #A77b35;
+
+    padding: 3px 10px;
+}
+
+mainbox {
+    orientation: vertical;
+    children: [ inputbar, listview ];
+    spacing: 2px;
+    background-color: transparent;
+}
+
+inputbar {
+    children: [ prompt, entry ];
+    spacing: 8px;
+    padding: 2px 4px;
+    background-color: transparent;
+}
+
+prompt {
+    text-color: #9BAE9A;
+    background-color: transparent;
+}
+
+entry {
+    expand: true;
+    placeholder: "Search applications...";
+    placeholder-color: @muted;
+    background-color: transparent;
+    text-color: @fg;
+    cursor: text;
+}
+
+listview {
+    enabled: true;
+    columns: 1;
+    lines: 5;
+    fixed-height: true;
+    cycle: true;
+    scrollbar: false;
+    spacing: 1px;
+    background-color: transparent;
+}
+
+element {
+    padding: 2px 8px;
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element selected {
+    background-color: @selected;
+    text-color: @gold;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+}
+
+element-icon {
+    background-color: transparent;
+    size: 14px;
+}
+
+scrollbar {
+    enabled: false;
+}
