@@ -35,6 +35,18 @@ myLayoutHook = avoidStruts $ spacingWithEdge 3 $
 myManageHook :: ManageHook
 myManageHook = insertPosition End Newer <+> manageHook def
 
+myWorkspaces =
+    [ "I"
+    , "II"
+    , "III"
+    , "IV"
+    , "V"
+    , "VI"
+    , "VII"
+    , "VIII"
+    , "IX"
+    ]
+
 toggleFloat :: Window -> X ()
 toggleFloat w = withWindowSet $ \ws ->
     if M.member w (W.floating ws)
@@ -51,20 +63,22 @@ myStartupHook = do
     spawnOnce "gnome-keyring-daemon --start --components=pkcs11,secrets,ssh"
     spawnOnce "killall picom; picom &"
     spawnOnce "pkill -f 'notification-daemon' && sleep 0.5 && dunst"
-    spawnOnce "xwallpaper --output eDP-1 --maximize /home/urumi/.wallpapers/8ztrtsedsfxgzuoi.png"
+    spawnOnce "xwallpaper --output eDP-1 --maximize /home/urumi/.wallpapers/Shinouji_Matsurika_wallpaper.png"
+    spawnOnce "xrdb -merge ~/.Xresources"
     spawnOnce "setxkbmap de"
+    spawnOnce "blueman-applet &"
 
 
 myXmobarPP :: PP
 myXmobarPP = def
-    { ppSep             = xmobarColor "#756b5d" "" "  •  "
-    , ppCurrent         = xmobarColor "#c5a04b" ""
+    { ppSep             = xmobarColor "#8996D9" "" "  •  "
+    , ppCurrent         = xmobarColor "#A5B9E9" ""
                          . wrap " " " "
     , ppVisible         = xmobarColor "#FEFEF6" ""
                          . wrap " " " "
-    , ppHidden          = xmobarColor "#a9b1d6" ""
+    , ppHidden          = xmobarColor "#8056B9" ""
                          . wrap " " " "
-    , ppHiddenNoWindows = xmobarColor "#756b5d" ""
+    , ppHiddenNoWindows = xmobarColor "#858795" ""
     , ppUrgent          = xmobarColor "#BF4124" ""
                          . wrap "!" "!"
     , ppTitle           = const ""
@@ -103,5 +117,6 @@ main = xmonad . ewmhFullscreen . ewmh $ withEasySB myStatusBar defToggleStrutsKe
     , layoutHook = myLayoutHook
     , startupHook = myStartupHook
     , manageHook = myManageHook
+    , workspaces = myWorkspaces
     }
     `additionalKeysP` myKeys
