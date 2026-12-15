@@ -91,7 +91,7 @@ myStatusBar = statusBarProp "xmobar" (pure myXmobarPP)
 
 myKeys =
     [ ("M-<Return>", spawn "kitty")
-    , ("M-t", spawn "cterm")
+    , ("M-t", spawn "thunderbird")
     , ("M-d", spawn "rofi -show drun -theme ~/.config/rofi/theme.rasi")
     , ("M-S-r", spawn "xmonad --recompile" >> spawn "xmonad --restart")
     , ("M-q", kill)
