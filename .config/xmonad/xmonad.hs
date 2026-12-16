@@ -55,7 +55,7 @@ toggleFloat w = withWindowSet $ \ws ->
 
 myStartupHook :: X ()
 myStartupHook = do
-    spawnOnce "xrandr --output eDP-1 --mode 2880x1800 --scale-from 1920x1200 --rotate normal --pos 0x0"
+    spawnOnce "xrandr --output eDP-1 --mode 2880x1800 --scale-from 1920x1200 --rate 60 --rotate normal --pos 0x0"
     spawnOnce "dbus-update-activation-environment --systemd DISPLAY XAUTHORITY XDG_SESSION_TYPE=x11 XDG_CURRENT_DESKTOP=xmonad"
     spawnOnce "gentoo-pipewire-launcher"
     spawnOnce "lxqt-policykit-agent"
