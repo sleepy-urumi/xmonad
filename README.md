@@ -4,6 +4,27 @@ Self build xmonad configuration.
 ## Reminder
 Please change stuff like display-, battery-, userconfiguration to your own system. Also you yourself are responsible for installing and using this configuration, if something breaks on your system, that's on you. So please check if u have all the required software for this configuration to work or use alternatives, which have to be changed in the configuration manually.
 
+## Shortcuts
+- **Modkey** - Super
+- **Mod + Return** - spawn Terminal (_kitty_)
+- **Mod + t** - spawn Mailclient (_thunderbird_)
+- **Mod + d** - spawn Applauncher (_rofi_)
+- **Mod + Shift + s** -  take a Screenshot (_flameshot_)
+- **Mod + Shift + r** - Recompile & Restart XMonad
+- **Mod + q** - kill focused window
+- **Mod + x** - launch suspension script
+- **Mod + y** - toggle Focus Mode (_for minimal resource usage_)
+- **Mod + c** - spawn Browser (_Librewolf_)
+- **Mod + e** - spawn Filemanager (_PCManFM_)
+- **Mod + s** - toggle Float
+
+### Fn-Keys Shortcuts
+- **F6** - Brightness +5%
+- **F5** - Brightness -5%
+- **F3** - Volume +5%
+- **F2** - Volume -5%
+- **F1** - toggle Volume Mute
+
 ### Browser's
 
 Main: https://librewolf.net/
