@@ -23,6 +23,26 @@ xlibre-meta xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xorg-xinit
 xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-input-libinput
 ```
 
+### How to get this configuration
+> [!WARNING]
+> You may need to tweak some commands
+
+You'll need git: ```git```
+
+Then clone it:
+```
+git clone https://github.com/sleepy-urumi/xmonad ~/xmonad_sleepy-urumi_repo
+```
+After that you'll need to edit / tweak everything down to you're system. Also make sure all dependencies are installed. 
+
+Then just copy the files into .config & .scripts
+```
+mkdir -p .config
+\mkdir -p .scripts
+\cp -r ~/xmonad_sleepy-urumi_repo/.scripts/ ~/.scripts
+\cp -r ~/xmonad_sleepy-urumi_repo/.config/ ~/.config
+```
+
 ## Shortcuts
 > [!TIP]
 > You can tweak the shortcuts to your liking.
@@ -54,7 +74,7 @@ xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-
 
 - **Basic**
 ```
-xmonad xmobar xmonad-contrib ghc cabal-install git librewolf thunderbird kitty vim pcmanfm rofi flameshot xwallpaper pipewire pipewire-audio pipewire-alsa pipewire-pulse wireplumber pavucontrol networkmanager network-manager-applet bluez bluez-utils blueman polkit betterlockscreen i3lock-color
+xmonad xmobar xmonad-contrib ghc cabal-install librewolf thunderbird kitty vim pcmanfm rofi flameshot xwallpaper pipewire pipewire-audio pipewire-alsa pipewire-pulse wireplumber pavucontrol networkmanager network-manager-applet bluez bluez-utils blueman polkit betterlockscreen i3lock-color
 ```
 - **Laptop specific**
 ```
