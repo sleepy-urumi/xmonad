@@ -3,6 +3,15 @@ Self build xmonad configuration.
 
 **XMonad's website**: https://xmonad.org/
 
+### XLibre
+I use XLibre (https://www.xlibre.net/), but xorg is also an option.
+
+**Dependencies if...**
+
+..._XLibre_: ``` xlibre-meta xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xorg-xinit ```
+
+..._xorg_: ``` xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-input-libinput ```
+
 ## Reminder
 Please change stuff like display-, battery-, userconfiguration to your own system. Also you yourself are responsible for installing and using this configuration, if something breaks on your system, that's on you. So please check if u have all the required software for this configuration to work or use alternatives, which have to be changed in the configuration manually.
 
@@ -77,7 +86,7 @@ Flameshot **-** https://flameshot.org/ _or_ https://github.com/flameshot-org/fla
 
 - **Basic**
 ```
-xlibre-meta xorg-xrandr xorg-xsetroot xorg-xinput xorg-xinit xmonad xmobar xmonad-contrib ghc cabal-install git librewolf thunderbird kitty vim pcmanfm rofi flameshot xwallpaper pipewire pipewire-audio pipewire-alsa pipewire-pulse wireplumber pavucontrol networkmanager network-manager-applet bluez bluez-utils blueman polkit
+xmonad xmobar xmonad-contrib ghc cabal-install git librewolf thunderbird kitty vim pcmanfm rofi flameshot xwallpaper pipewire pipewire-audio pipewire-alsa pipewire-pulse wireplumber pavucontrol networkmanager network-manager-applet bluez bluez-utils blueman polkit
 ```
 - **Laptop specific**
 ```
