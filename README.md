@@ -40,7 +40,9 @@ fish **-** https://fishshell.com/
 ### Editors
 
 vim **-** https://www.vim.org/ _/_ https://github.com/vim/vim
+
 vscodium **-** https://vscodium.com/#intro
+
 intellij **-** https://www.jetbrains.com/idea/
 
 
