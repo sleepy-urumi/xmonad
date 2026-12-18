@@ -25,6 +25,8 @@ Please change stuff like display-, battery-, userconfiguration to your own syste
 - **F2** - Volume -5%
 - **F1** - toggle Volume Mute
 
+## Stuff I use
+
 ### Browser's
 
 Main: https://librewolf.net/
