@@ -8,9 +8,15 @@ I use XLibre (https://www.xlibre.net/), but xorg is also an option.
 
 **Dependencies if...**
 
-..._XLibre_: ``` xlibre-meta xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xorg-xinit ```
+..._XLibre_: 
+```
+xlibre-meta xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xorg-xinit
+```
 
-..._xorg_: ``` xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-input-libinput ```
+..._xorg_:
+```
+xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-input-libinput
+```
 
 ## Reminder
 Please change stuff like display-, battery-, userconfiguration to your own system. Also you yourself are responsible for installing and using this configuration, if something breaks on your system, that's on you. So please check if u have all the required software for this configuration to work or use alternatives, which have to be changed in the configuration manually.
