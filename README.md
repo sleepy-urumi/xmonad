@@ -73,7 +73,26 @@ tlp **-** https://linrunner.de/tlp/
 
 Flameshot **-** https://flameshot.org/ _or_ https://github.com/flameshot-org/flameshot
 
+## Dependencies
+
+- **Basic**
+```
+xlibre-meta xorg-xrandr xorg-xsetroot xorg-xinput xorg-xinit xmonad xmobar xmonad-contrib ghc cabal-install git librewolf thunderbird kitty vim pcmanfm rofi flameshot xwallpaper pipewire pipewire-audio pipewire-alsa pipewire-pulse wireplumber pavucontrol networkmanager network-manager-applet bluez bluez-utils blueman polkit
+```
+- **Laptop specific**
+```
+tlp tlp-rdw brightnessctl
+```
+- **Extendet**
+```
+fish vscodium intellij flameshot
+```
+
+## Design
+
 ### Wallpaper
+**Wallpaper Application**: xwallpaper **-** https://github.com/stoeckmann/xwallpaper
+
 <p align="left">
   <img src="https://konachan.net/jpeg/2a16d3c7da5f67b97a40fc1786973750/Konachan.com%20-%2045050%20maid%20maria_holic%20shinouji_matsurika.jpg" width="576" height="360" alt="Sleepy Urumi's Wallpaper">
 </p>
