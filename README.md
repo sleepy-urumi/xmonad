@@ -3,8 +3,11 @@ Self build xmonad configuration.
 
 **XMonad's website**: https://xmonad.org/
 
+> [!IMPORTANT]
+> Please change stuff like display-, battery-, userconfiguration to your own system. Also you yourself are responsible for installing and using this configuration, if something breaks on your system, that's on you. So please check if u have all the required software for this configuration to work or use alternatives, which have to be changed in the configuration manually.
+
 ### XLibre
-I use XLibre (https://www.xlibre.net/), but xorg is also an option.
+I use XLibre (https://www.xlibre.net/), but Xorg is also an option.
 
 **Dependencies if...**
 
@@ -13,13 +16,13 @@ I use XLibre (https://www.xlibre.net/), but xorg is also an option.
 xlibre-meta xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xorg-xinit
 ```
 
-..._xorg_:
+..._Xorg_:
 ```
 xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-input-libinput
 ```
 
-## Reminder
-Please change stuff like display-, battery-, userconfiguration to your own system. Also you yourself are responsible for installing and using this configuration, if something breaks on your system, that's on you. So please check if u have all the required software for this configuration to work or use alternatives, which have to be changed in the configuration manually.
+> [!WARNING]
+> package names can vary, depending on you're Distro
 
 ## Shortcuts
 - **Modkey** - Super
@@ -89,6 +92,9 @@ tlp **-** https://linrunner.de/tlp/
 Flameshot **-** https://flameshot.org/ _or_ https://github.com/flameshot-org/flameshot
 
 ## Dependencies
+
+> [!WARNING]
+> package names can vary, depending on you're Distro
 
 - **Basic**
 ```
