@@ -31,11 +31,13 @@ Please change stuff like display-, battery-, userconfiguration to your own syste
 
 ### Internet / Web
 
-**Main**: https://librewolf.net/
+**Main**: Lubrewolf **-** https://librewolf.net/
 
-**Secondary**: https://ardia.dev/
+**Secondary**: Ardia **-** https://ardia.dev/
 
-**Search Engine**: https://www.qwant.com/
+**Search Engine**: Qwant **-** https://www.qwant.com/
+
+**Mailclient**: Thinderbird **-** https://www.thunderbird.net/
 
 ### Terminal & Shell
 
@@ -45,7 +47,7 @@ Please change stuff like display-, battery-, userconfiguration to your own syste
 
 ### Editors
 
-vim **-** https://www.vim.org/ _/_ https://github.com/vim/vim
+vim **-** https://www.vim.org/ _or_ https://github.com/vim/vim
 
 vscodium **-** https://vscodium.com/#intro
 
@@ -58,6 +60,14 @@ xmobar **-** https://github.com/mathstuf/xmobar
 ### Applauncher
 
 rofi **-** https://github.com/davatorium/rofi
+
+### Filemanager
+
+PCManFM **-** https://github.com/lxde/pcmanfm
+
+### Screenshot-Application
+
+Flameshot **-** https://flameshot.org/ _or_ https://github.com/flameshot-org/flameshot
 
 ### Wallpaper
 <p align="left">
