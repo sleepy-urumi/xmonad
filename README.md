@@ -37,7 +37,7 @@ Please change stuff like display-, battery-, userconfiguration to your own syste
 
 **Search Engine**: Qwant **-** https://www.qwant.com/
 
-**Mailclient**: Thinderbird **-** https://www.thunderbird.net/
+**Mailclient**: Thunderbird **-** https://www.thunderbird.net/
 
 ### Terminal & Shell
 
