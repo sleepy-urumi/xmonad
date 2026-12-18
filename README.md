@@ -10,6 +10,8 @@ Self build xmonad configuration.
 I use XLibre (https://www.xlibre.net/), but Xorg is also an option.
 
 **Dependencies if...**
+> [!WARNING]
+> Package names can vary depending on your distribution.
 
 ..._XLibre_: 
 ```
@@ -21,10 +23,10 @@ xlibre-meta xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xorg-xinit
 xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-input-libinput
 ```
 
-> [!WARNING]
-> Package names can vary depending on your distribution.
-
 ## Shortcuts
+> [!TIP]
+> You can tweak the shortcuts to your liking.
+
 - **Modkey** - Super
 - **Mod + Return** - spawn Terminal (_kitty_)
 - **Mod + t** - spawn Mailclient (_thunderbird_)
@@ -44,9 +46,6 @@ xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-
 - **F3** - Volume +5%
 - **F2** - Volume -5%
 - **F1** - toggle Volume Mute
-
-> [!TIP]
-> You can tweak the shortcuts to your liking.
 
 ## Dependencies
 
