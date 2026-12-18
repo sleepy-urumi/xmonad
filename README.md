@@ -63,7 +63,7 @@ tlp tlp-rdw brightnessctl
 ```
 - **Extendet**
 ```
-fish vscodium intellij flameshot
+fish vscodium intellij
 ```
 
 ## Stuff I use
