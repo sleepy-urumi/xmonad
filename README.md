@@ -4,7 +4,7 @@ Self build xmonad configuration.
 **XMonad's website**: https://xmonad.org/
 
 > [!IMPORTANT]
-> Please change stuff like display-, battery-, userconfiguration to your own system. Also you yourself are responsible for installing and using this configuration, if something breaks on your system, that's on you. So please check if u have all the required software for this configuration to work or use alternatives, which have to be changed in the configuration manually.
+> Please adapt settings such as display, battery and user configuration to your own system. You are also responsible for installing and using this configuration. If something breaks on your system, it is your responsibility. Please therefore check that you have all the required software for this configuration to work, or use alternatives which will need to be changed manually in the configuration.
 
 ### XLibre
 I use XLibre (https://www.xlibre.net/), but Xorg is also an option.
@@ -22,7 +22,7 @@ xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-
 ```
 
 > [!WARNING]
-> package names can vary, depending on you're Distro
+> Package names can vary depending on your distribution.
 
 ## Shortcuts
 - **Modkey** - Super
@@ -44,6 +44,9 @@ xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-
 - **F3** - Volume +5%
 - **F2** - Volume -5%
 - **F1** - toggle Volume Mute
+
+> [!TIP]
+> You can tweak the shortcuts to your liking.
 
 ## Stuff I use
 
@@ -94,7 +97,7 @@ Flameshot **-** https://flameshot.org/ _or_ https://github.com/flameshot-org/fla
 ## Dependencies
 
 > [!WARNING]
-> package names can vary, depending on you're Distro
+> Package names can vary depending on your distribution.
 
 - **Basic**
 ```
