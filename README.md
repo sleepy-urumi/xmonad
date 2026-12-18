@@ -31,7 +31,7 @@ Please change stuff like display-, battery-, userconfiguration to your own syste
 
 ### Internet / Web
 
-**Main**: Lubrewolf **-** https://librewolf.net/
+**Main**: Librewolf **-** https://librewolf.net/
 
 **Secondary**: Ardia **-** https://ardia.dev/
 
