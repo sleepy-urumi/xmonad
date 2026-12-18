@@ -48,6 +48,24 @@ xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-
 > [!TIP]
 > You can tweak the shortcuts to your liking.
 
+## Dependencies
+
+> [!WARNING]
+> Package names can vary depending on your distribution.
+
+- **Basic**
+```
+xmonad xmobar xmonad-contrib ghc cabal-install git librewolf thunderbird kitty vim pcmanfm rofi flameshot xwallpaper pipewire pipewire-audio pipewire-alsa pipewire-pulse wireplumber pavucontrol networkmanager network-manager-applet bluez bluez-utils blueman polkit
+```
+- **Laptop specific**
+```
+tlp tlp-rdw brightnessctl
+```
+- **Extendet**
+```
+fish vscodium intellij flameshot
+```
+
 ## Stuff I use
 
 ### Internet / Web
@@ -93,24 +111,6 @@ tlp **-** https://linrunner.de/tlp/
 ### Screenshot-Application
 
 Flameshot **-** https://flameshot.org/ _or_ https://github.com/flameshot-org/flameshot
-
-## Dependencies
-
-> [!WARNING]
-> Package names can vary depending on your distribution.
-
-- **Basic**
-```
-xmonad xmobar xmonad-contrib ghc cabal-install git librewolf thunderbird kitty vim pcmanfm rofi flameshot xwallpaper pipewire pipewire-audio pipewire-alsa pipewire-pulse wireplumber pavucontrol networkmanager network-manager-applet bluez bluez-utils blueman polkit
-```
-- **Laptop specific**
-```
-tlp tlp-rdw brightnessctl
-```
-- **Extendet**
-```
-fish vscodium intellij flameshot
-```
 
 ## Design
 
