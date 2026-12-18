@@ -65,6 +65,10 @@ rofi **-** https://github.com/davatorium/rofi
 
 PCManFM **-** https://github.com/lxde/pcmanfm
 
+### Battery management
+
+tlp **-** https://linrunner.de/tlp/
+
 ### Screenshot-Application
 
 Flameshot **-** https://flameshot.org/ _or_ https://github.com/flameshot-org/flameshot
