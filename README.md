@@ -55,7 +55,7 @@ xorg-server xorg-xinit xorg-xrandr xorg-xinput xorg-xsetroot xorg-xdpyinfo xf86-
 
 - **Basic**
 ```
-xmonad xmobar xmonad-contrib ghc cabal-install git librewolf thunderbird kitty vim pcmanfm rofi flameshot xwallpaper pipewire pipewire-audio pipewire-alsa pipewire-pulse wireplumber pavucontrol networkmanager network-manager-applet bluez bluez-utils blueman polkit
+xmonad xmobar xmonad-contrib ghc cabal-install git librewolf thunderbird kitty vim pcmanfm rofi flameshot xwallpaper pipewire pipewire-audio pipewire-alsa pipewire-pulse wireplumber pavucontrol networkmanager network-manager-applet bluez bluez-utils blueman polkit betterlockscreen i3lock-color
 ```
 - **Laptop specific**
 ```
