@@ -9,7 +9,7 @@ set -gx CLUTTER_BACKEND "wayland"
 set -gx ELECTRON_OZONE_PLATFORM_HINT "wayland"
 set -gx GTK_THEME Fluent-Dark
 
-alias update="doas /home/urumi/.scripts/updateButKernel.sh"
+alias update="doas /home/urumi/.scripts/update.sh"
 
 set -gx EDITOR vim
 set -gx BROWSER librewolf-bin
