@@ -1,6 +1,8 @@
 # XMonad Configuration -- Sleepy Urumi
 Self build xmonad configuration.
 
+**XMonad's website**: https://xmonad.org/
+
 ## Reminder
 Please change stuff like display-, battery-, userconfiguration to your own system. Also you yourself are responsible for installing and using this configuration, if something breaks on your system, that's on you. So please check if u have all the required software for this configuration to work or use alternatives, which have to be changed in the configuration manually.
 
@@ -27,17 +29,19 @@ Please change stuff like display-, battery-, userconfiguration to your own syste
 
 ## Stuff I use
 
-### Browser's
+### Internet / Web
 
-Main: https://librewolf.net/
+**Main**: https://librewolf.net/
 
-Secondary: https://ardia.dev/
+**Secondary**: https://ardia.dev/
 
-Search Engine: https://www.qwant.com/
+**Search Engine**: https://www.qwant.com/
 
-### Shell
+### Terminal & Shell
 
-fish **-** https://fishshell.com/
+**Terminal Emulator**: kitty **-** https://sw.kovidgoyal.net/kitty/
+
+**Shell**: fish **-** https://fishshell.com/
 
 ### Editors
 
@@ -47,6 +51,9 @@ vscodium **-** https://vscodium.com/#intro
 
 intellij **-** https://www.jetbrains.com/idea/
 
+### Bar / Panel
+
+xmobar **-** https://github.com/mathstuf/xmobar
 
 ### Wallpaper
 <p align="left">
