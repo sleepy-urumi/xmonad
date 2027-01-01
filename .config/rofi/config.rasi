@@ -1,0 +1,137 @@
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+
+    drun-display-format: "{name}";
+    display-drun: "󰀻";
+    display-run: "";
+    display-window: "";
+
+    matching: "fuzzy";
+    sorting-method: "fzf";
+    sort: true;
+
+    hover-select: false;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+
+    terminal: "kitty";
+    kb-mode-next: "Control+Tab";
+    kb-mode-previous: "Control+Shift+Tab";
+}
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+    background-color: transparent;
+    text-color: #E6EAF2;
+
+    margin: 0px;
+    padding: 0px;
+    spacing: 0px;
+}
+
+window {
+    location: center;
+    width: 520px;
+    y-offset: -20px;
+
+    border: 2px;
+    border-color: #7A8FC9;
+    border-radius: 0px;
+
+    background-color: #13141DE8;
+}
+
+mainbox {
+    padding: 14px;
+    background-color: transparent;
+}
+
+inputbar {
+    background-color: #1E2130;
+    border: 1px;
+    border-color: #363C52;
+    border-radius: 0px;
+
+    padding: 10px 14px;
+    spacing: 10px;
+}
+
+prompt {
+    text-color: #8EA4D2;
+    background-color: transparent;
+}
+
+entry {
+    text-color: #E6EAF2;
+    placeholder: "Search...";
+    placeholder-color: #5A627A;
+    background-color: transparent;
+}
+
+listview {
+    background-color: transparent;
+    margin: 12px 0px 0px;
+
+    columns: 1;
+    lines: 7;
+    fixed-height: false;
+    scrollbar: false;
+    spacing: 4px;
+}
+
+element {
+    padding: 9px 12px;
+    spacing: 10px;
+    border-radius: 0px;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: transparent;
+    text-color: #B0B8CE;
+}
+
+element normal.active {
+    background-color: transparent;
+    text-color: #8EA4D2;
+}
+
+element normal.urgent {
+    background-color: #2D1F28;
+    text-color: #E47A98;
+}
+
+element selected.normal,
+element selected.active {
+    background-color: #45537A;
+    text-color: #F3F5FA;
+}
+
+element selected.urgent {
+    background-color: #C95B7B;
+    text-color: #13141D;
+}
+
+element-icon {
+    size: 22px;
+    background-color: transparent;
+}
+
+element-text {
+    text-color: inherit;
+    background-color: transparent;
+    vertical-align: 0.5;
+}
+
+message {
+    margin: 10px 0px 0px;
+    border-radius: 0px;
+    background-color: transparent;
+}
+
+textbox {
+    padding: 8px 12px;
+    background-color: transparent;
+    text-color: #8EA4D2;
+}
