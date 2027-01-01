@@ -59,43 +59,44 @@ myStartupHook = do
     spawnOnce "dbus-update-activation-environment --systemd DISPLAY XAUTHORITY XDG_SESSION_TYPE=x11 XDG_CURRENT_DESKTOP=xmonad"
     spawnOnce "gentoo-pipewire-launcher"
     spawnOnce "lxqt-policykit-agent"
-    spawnOnce "udiskie"
+    spawnOnce "udiskie --automount --notify"
     spawnOnce "gnome-keyring-daemon --start --components=pkcs11,secrets,ssh"
     spawnOnce "killall picom; picom &"
     spawnOnce "pkill -f 'notification-daemon' && sleep 0.5 && dunst"
-    spawnOnce "xwallpaper --output eDP-1 --maximize /home/urumi/.wallpapers/Shinouji_Matsurika_wallpaper.png"
+    spawnOnce "xwallpaper --output eDP-1 --stretch /home/urumi/.wallpapers/wallhaven-yjgq3k.jpg"
     spawnOnce "xrdb -merge ~/.Xresources"
     spawnOnce "setxkbmap de"
     spawnOnce "blueman-applet &"
-
+    spawn "/home/urumi/.scripts/clipmenud-launch.sh &"
 
 myXmobarPP :: PP
 myXmobarPP = def
-    { ppSep             = xmobarColor "#8996D9" "" "  •  "
-    , ppCurrent         = xmobarColor "#A5B9E9" ""
+    { ppSep             = xmobarColor "#5A627A" "" "  •  "
+    , ppCurrent         = xmobarColor "#8EA4D2" ""
                          . wrap " " " "
-    , ppVisible         = xmobarColor "#FEFEF6" ""
+    , ppVisible         = xmobarColor "#9E93B5" ""
                          . wrap " " " "
-    , ppHidden          = xmobarColor "#8056B9" ""
+    , ppHidden          = xmobarColor "#B0B8CE" ""
                          . wrap " " " "
-    , ppHiddenNoWindows = xmobarColor "#858795" ""
-    , ppUrgent          = xmobarColor "#BF4124" ""
+    , ppHiddenNoWindows = xmobarColor "#4A4E5E" ""
+    , ppUrgent          = xmobarColor "#C95B7B" ""
                          . wrap "!" "!"
     , ppTitle           = const ""
     , ppLayout          = const ""
     , ppOrder           = \(ws : _ : _) -> [ws]
     }
 
-
 myStatusBar = statusBarProp "xmobar" (pure myXmobarPP)
 
 myKeys =
     [ ("M-<Return>", spawn "kitty")
     , ("M-t", spawn "thunderbird")
-    , ("M-d", spawn "rofi -show drun -theme ~/.config/rofi/theme.rasi")
-    , ("M-S-r", spawn "xmonad --recompile" >> spawn "xmonad --restart")
+    , ("M-d", spawn "rofi -show drun")
+    , ("M-S-s", spawn "flameshot gui")
+    , ("M-S-r", spawn "xmonad --recompile && xmonad --restart")
     , ("M-q", kill)
-    , ("M-x", spawn "/home/urumi/.scripts/suspend.sh")
+    , ("M-x", spawn "/home/urumi/.scripts/session-manager.sh")
+    , ("M-w", spawn "/home/urumi/.scripts/clipboard.sh")
     , ("M-y", spawn "/home/urumi/.scripts/xmonad/enterFocusMode.sh toggle")
     , ("M-c", spawn "librewolf-bin")
     , ("M-e", spawn "pcmanfm")
@@ -112,8 +113,8 @@ main = xmonad . ewmhFullscreen . ewmh $ withEasySB myStatusBar defToggleStrutsKe
     { modMask = mod4Mask
     , terminal = "kitty"
     , borderWidth = 2
-    , normalBorderColor = "#2A2D3F"
-    , focusedBorderColor = "#c5a04b"
+    , normalBorderColor  = "#2D2A38"
+    , focusedBorderColor = "#7A8FC9"
     , layoutHook = myLayoutHook
     , startupHook = myStartupHook
     , manageHook = myManageHook
